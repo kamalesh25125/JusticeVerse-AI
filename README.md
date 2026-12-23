@@ -34,3 +34,11 @@ Python · FastAPI · LangChain · Pinecone · Elasticsearch · Docker
 ## Note
 
 This repository currently contains project documentation and research material. Add the application source code, setup instructions and screenshots here when ready.
+
+## Project Components & Resources
+
+The complete project components and supporting files are available in the shared Google Drive folder:
+
+[**Open JusticeVerse AI Components (Google Drive)**](https://drive.google.com/drive/folders/15BnL2wnv0Hl8M8wa94MxQwovpRRq4Gqk?usp=sharing)
+
+This folder currently contains the project bundle `JusticeVerse Test (2).zip`. Open the folder to access the shared materials.
